@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp minimalist 2x2 tile grid symbolizing 2048 centered in 66dp safe zone -->
+    <path
+        android:fillColor="#EDB934"
+        android:pathData="M34,30 L74,30 A4,4 0 0,1 78,34 L78,74 A4,4 0 0,1 74,78 L34,78 A4,4 0 0,1 30,74 L30,34 A4,4 0 0,1 34,30 Z" />
+    <!-- Top-left tile -->
+    <path
+        android:fillColor="#FAF8EF"
+        android:pathData="M37,35 L50,35 A2,2 0 0,1 52,37 L52,50 A2,2 0 0,1 50,52 L37,52 A2,2 0 0,1 35,50 L35,37 A2,2 0 0,1 37,35 Z" />
+    <!-- Top-right tile -->
+    <path
+        android:fillColor="#F2DFB6"
+        android:pathData="M58,35 L71,35 A2,2 0 0,1 73,37 L73,50 A2,2 0 0,1 71,52 L58,52 A2,2 0 0,1 56,50 L56,37 A2,2 0 0,1 58,35 Z" />
+    <!-- Bottom-left tile -->
+    <path
+        android:fillColor="#E07C3E"
+        android:pathData="M37,56 L50,56 A2,2 0 0,1 52,58 L52,71 A2,2 0 0,1 50,73 L37,73 A2,2 0 0,1 35,71 L35,58 A2,2 0 0,1 37,56 Z" />
+    <!-- Bottom-right tile (bright gold 2048 accent) -->
+    <path
+        android:fillColor="#FAF8EF"
+        android:pathData="M58,56 L71,56 A2,2 0 0,1 73,58 L73,71 A2,2 0 0,1 71,73 L58,73 A2,2 0 0,1 56,71 L56,58 A2,2 0 0,1 58,56 Z" />
+</vector>

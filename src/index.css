@@ -1,0 +1,269 @@
+@import "tailwindcss";
+
+:root,
+:root[data-theme="classic"] {
+  --bg: #FAF8EF;
+  --surface: #ECE6D8;
+  --surface-hover: #E1D9C6;
+  --surface-active: #D4CBB5;
+  --modal-bg: #FAF8EF;
+  --scrim: rgba(45, 38, 30, 0.48);
+  --text: #3B332B;
+  --text-muted: #776E65;
+  --divider: rgba(59, 51, 43, 0.12);
+  --board: #BBADA0;
+  --cell: #CDC1B4;
+  --accent: #8F7A66;
+  --accent-hover: #7A6756;
+  --accent-text: #FFFFFF;
+
+  --t-2-bg: #EEE4DA; --t-2-fg: #5C5248;
+  --t-4-bg: #EDE0C8; --t-4-fg: #544A40;
+  --t-8-bg: #F2A65A; --t-8-fg: #FFFFFF;
+  --t-16-bg: #EE884B; --t-16-fg: #FFFFFF;
+  --t-32-bg: #DF6B41; --t-32-fg: #FFFFFF;
+  --t-64-bg: #CE4E2F; --t-64-fg: #FFFFFF;
+  --t-128-bg: #E5C14D; --t-128-fg: #FFFFFF;
+  --t-256-bg: #DFB437; --t-256-fg: #FFFFFF;
+  --t-512-bg: #D9A726; --t-512-fg: #FFFFFF;
+  --t-1024-bg: #CC9618; --t-1024-fg: #FFFFFF;
+  --t-2048-bg: #BF860A; --t-2048-fg: #FFFFFF;
+  --t-hi-bg: #3A322A; --t-hi-fg: #FAF8EF;
+}
+
+:root[data-theme="classic-dark"] {
+  --bg: #1B1917;
+  --surface: #2B2622;
+  --surface-hover: #38312C;
+  --surface-active: #453C36;
+  --modal-bg: #24201D;
+  --scrim: rgba(0, 0, 0, 0.62);
+  --text: #F5EFE6;
+  --text-muted: #ABA196;
+  --divider: rgba(255, 255, 255, 0.1);
+  --board: #2E2925;
+  --cell: #3D3732;
+  --accent: #CC961E;
+  --accent-hover: #B88416;
+  --accent-text: #FFFFFF;
+
+  --t-2-bg: #4A433D; --t-2-fg: #F5EFE6;
+  --t-4-bg: #5B5046; --t-4-fg: #F7F1E7;
+  --t-8-bg: #C97B36; --t-8-fg: #FFFFFF;
+  --t-16-bg: #CC6834; --t-16-fg: #FFFFFF;
+  --t-32-bg: #C45335; --t-32-fg: #FFFFFF;
+  --t-64-bg: #B23E2A; --t-64-fg: #FFFFFF;
+  --t-128-bg: #C2992D; --t-128-fg: #FFFFFF;
+  --t-256-bg: #C99A22; --t-256-fg: #FFFFFF;
+  --t-512-bg: #CF9B1A; --t-512-fg: #FFFFFF;
+  --t-1024-bg: #D6A124; --t-1024-fg: #FFFFFF;
+  --t-2048-bg: #DFA81E; --t-2048-fg: #1B1917;
+  --t-hi-bg: #7A5CC7; --t-hi-fg: #FFFFFF;
+}
+
+:root[data-theme="sunset"] {
+  --bg: #FBF6F4;
+  --surface: #F0E6E3;
+  --surface-hover: #E5D7D3;
+  --surface-active: #D8C7C2;
+  --modal-bg: #FDF9F8;
+  --scrim: rgba(54, 34, 34, 0.45);
+  --text: #462F30;
+  --text-muted: #7F6667;
+  --divider: rgba(70, 47, 48, 0.12);
+  --board: #C7B5B2;
+  --cell: #D9C9C6;
+  --accent: #B45B5E;
+  --accent-hover: #9E4B4E;
+  --accent-text: #FFFFFF;
+
+  --t-2-bg: #F3E5E2; --t-2-fg: #5C4344;
+  --t-4-bg: #F1D3CC; --t-4-fg: #573B3B;
+  --t-8-bg: #EB9F8C; --t-8-fg: #FFFFFF;
+  --t-16-bg: #E18072; --t-16-fg: #FFFFFF;
+  --t-32-bg: #CF5E62; --t-32-fg: #FFFFFF;
+  --t-64-bg: #B54454; --t-64-fg: #FFFFFF;
+  --t-128-bg: #E0A854; --t-128-fg: #FFFFFF;
+  --t-256-bg: #DC9F3E; --t-256-fg: #FFFFFF;
+  --t-512-bg: #D89624; --t-512-fg: #FFFFFF;
+  --t-1024-bg: #8E3B59; --t-1024-fg: #FFFFFF;
+  --t-2048-bg: #6F2948; --t-2048-fg: #FFFFFF;
+  --t-hi-bg: #3D1C2E; --t-hi-fg: #FDF2EF;
+}
+
+:root[data-theme="sage"] {
+  --bg: #F5F6F1;
+  --surface: #E7EAE0;
+  --surface-hover: #DAE0D1;
+  --surface-active: #CCD4C0;
+  --modal-bg: #F8F9F5;
+  --scrim: rgba(34, 46, 38, 0.45);
+  --text: #2B3B31;
+  --text-muted: #647368;
+  --divider: rgba(43, 59, 49, 0.12);
+  --board: #B3BCAC;
+  --cell: #C7CFC0;
+  --accent: #4E7A66;
+  --accent-hover: #3F6554;
+  --accent-text: #FFFFFF;
+
+  --t-2-bg: #E5E9DF; --t-2-fg: #405044;
+  --t-4-bg: #CEDBC5; --t-4-fg: #314536;
+  --t-8-bg: #8FB08A; --t-8-fg: #FFFFFF;
+  --t-16-bg: #6A9A79; --t-16-fg: #FFFFFF;
+  --t-32-bg: #4E826D; --t-32-fg: #FFFFFF;
+  --t-64-bg: #366B5F; --t-64-fg: #FFFFFF;
+  --t-128-bg: #C5A044; --t-128-fg: #FFFFFF;
+  --t-256-bg: #C19432; --t-256-fg: #FFFFFF;
+  --t-512-bg: #B88824; --t-512-fg: #FFFFFF;
+  --t-1024-bg: #2B524E; --t-1024-fg: #F3F6EE;
+  --t-2048-bg: #1E3B39; --t-2048-fg: #F4E7B6;
+  --t-hi-bg: #162928; --t-hi-fg: #E7EEE4;
+}
+
+:root[data-theme="slate"] {
+  --bg: #F3F5F8;
+  --surface: #E4E9EF;
+  --surface-hover: #D6DEE7;
+  --surface-active: #C6D1DE;
+  --modal-bg: #F8FAFC;
+  --scrim: rgba(24, 34, 48, 0.45);
+  --text: #223041;
+  --text-muted: #5C6B7C;
+  --divider: rgba(34, 48, 65, 0.12);
+  --board: #A7B1BC;
+  --cell: #BCC6D0;
+  --accent: #3E6B8D;
+  --accent-hover: #315875;
+  --accent-text: #FFFFFF;
+
+  --t-2-bg: #E4E9EF; --t-2-fg: #3A4B5E;
+  --t-4-bg: #CBD6E2; --t-4-fg: #2B3D50;
+  --t-8-bg: #7EA3BE; --t-8-fg: #FFFFFF;
+  --t-16-bg: #5887AA; --t-16-fg: #FFFFFF;
+  --t-32-bg: #3E6B8D; --t-32-fg: #FFFFFF;
+  --t-64-bg: #2B5272; --t-64-fg: #FFFFFF;
+  --t-128-bg: #D4924A; --t-128-fg: #FFFFFF;
+  --t-256-bg: #D18332; --t-256-fg: #FFFFFF;
+  --t-512-bg: #C47122; --t-512-fg: #FFFFFF;
+  --t-1024-bg: #24405A; --t-1024-fg: #FFFFFF;
+  --t-2048-bg: #182C3F; --t-2048-fg: #F7DEC0;
+  --t-hi-bg: #101E2B; --t-hi-fg: #E4ECF4;
+}
+
+:root[data-theme="amoled"] {
+  --bg: #000000;
+  --surface: #171717;
+  --surface-hover: #242424;
+  --surface-active: #303030;
+  --modal-bg: #121212;
+  --scrim: rgba(0, 0, 0, 0.78);
+  --text: #F2EFEA;
+  --text-muted: #99938C;
+  --divider: rgba(255, 255, 255, 0.12);
+  --board: #171717;
+  --cell: #232323;
+  --accent: #BD8620;
+  --accent-hover: #A67419;
+  --accent-text: #FFFFFF;
+
+  --t-2-bg: #2B2724; --t-2-fg: #EAE4DC;
+  --t-4-bg: #3D3630; --t-4-fg: #F2ECE4;
+  --t-8-bg: #A86228; --t-8-fg: #FFFFFF;
+  --t-16-bg: #AD5126; --t-16-fg: #FFFFFF;
+  --t-32-bg: #A94128; --t-32-fg: #FFFFFF;
+  --t-64-bg: #973124; --t-64-fg: #FFFFFF;
+  --t-128-bg: #A9821E; --t-128-fg: #FFFFFF;
+  --t-256-bg: #B78A1B; --t-256-fg: #FFFFFF;
+  --t-512-bg: #C49019; --t-512-fg: #FFFFFF;
+  --t-1024-bg: #C9931A; --t-1024-fg: #121212;
+  --t-2048-bg: #D9A226; --t-2048-fg: #0D0D0D;
+  --t-hi-bg: #5B4B9E; --t-hi-fg: #FFFFFF;
+}
+
+@layer base {
+  :root {
+    --tile-gap: 10px;
+  }
+
+  @media (min-width: 640px) {
+    :root {
+      --tile-gap: 12px;
+    }
+  }
+
+  html,
+  body {
+    height: 100%;
+    overscroll-behavior: none;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .font-display {
+    font-family: 'Outfit', 'Manrope', sans-serif;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+}
+
+.tile-surface {
+  background-color: var(--tile-bg);
+  color: var(--tile-fg);
+}
+
+/* Calm, minimal feedback only on newly spawned and merged tiles */
+@keyframes tile-appear-calm {
+  0% {
+    opacity: 0.4;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tile-merge-calm {
+  0% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes overlay-fade {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-tile-appear {
+  animation: tile-appear-calm 110ms ease-out both;
+}
+
+.animate-tile-merge {
+  animation: tile-merge-calm 120ms ease-out both;
+}
+
+.animate-overlay-fade {
+  animation: overlay-fade 160ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tile-appear,
+  .animate-tile-merge,
+  .animate-overlay-fade {
+    animation-duration: 1ms;
+  }
+}

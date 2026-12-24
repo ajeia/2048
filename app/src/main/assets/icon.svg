@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#E5A823" />
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="#EDB934" />
+  <text
+    x="256"
+    y="302"
+    text-anchor="middle"
+    font-family="Outfit, Liberation Sans, Arial, sans-serif"
+    font-size="162"
+    font-weight="800"
+    letter-spacing="-5"
+    fill="#FAF8EF"
+  >2048</text>
+</svg>

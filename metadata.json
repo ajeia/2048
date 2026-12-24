@@ -1,0 +1,6 @@
+{
+  "name": "2048",
+  "description": "Классическая игра 2048 с плавными анимациями, отменой ходов, тёмной темой, офлайн-работой и установкой на телефон.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
